@@ -21,6 +21,7 @@ INVALID_KANJI_PATTERNS = [
     re.compile(r"^第\d+回"),
     # TITLE<<Intel 4004>> KANJI<<4004>> YOMI<<よんまるまるよん>> 8
     re.compile(r"^[0-9]+$"),
+    re.compile(r"^.+の行政区分$"),
     # '''10.『七変化狸御殿』'''（しちへんげ たぬきごてん）
     re.compile(r"^[0-9]+\.『"),
     # TITLE<<四川省>> KANJI<<{{仮リンク|巴蜀(歴史)|zh|巴蜀|label=巴蜀}}>> YOMI<<はしょく>> 4
