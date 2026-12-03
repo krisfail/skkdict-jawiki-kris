@@ -17,6 +17,7 @@ INVALID_KANJI_PATTERNS = [
     re.compile(r"^\d+(月|世紀|年代|代|年)"),
     # 三代目尾上菊五郎
     re.compile(r"^(.代目|初代)"),
+    re.compile(r"^.+の(?:農業|鉱業)$"),
     # 第42回NHK紅白歌合戦
     re.compile(r"^第\d+回"),
     # TITLE<<Intel 4004>> KANJI<<4004>> YOMI<<よんまるまるよん>> 8
