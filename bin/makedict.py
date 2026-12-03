@@ -271,6 +271,7 @@ IGNORE_YOMIS = {
 META_PAGE_PATTERNS = (
     re.compile(r".*年表$"),
     re.compile(r".*(?:の)?一覧$"),
+    re.compile(r".+一覧表$"),
     re.compile(r".*用語集$"),
 )
 
