@@ -67,6 +67,7 @@ INVALID_KANJI_PATTERNS = [
     re.compile(r"^.*の用語$"),
     # ししょうしりーずししょうとぼくと /師匠シリーズ 〜師匠と僕と〜/
     re.compile(r"^.*〜.*〜.*$"),
+    re.compile(r"^.+の比較$"),
     # のろわれたむら /呪われた村<ジェルサレムズ・ロット>/
     re.compile(r".*[<>].*"),
 ]
