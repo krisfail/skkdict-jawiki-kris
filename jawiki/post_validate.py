@@ -35,6 +35,7 @@ INVALID_KANJI_PATTERNS = [
     # 日本(ごうしゅう)という表記がある。
     # https://ja.wikipedia.org/wiki/%E6%B1%9F%E5%B7%9E
     re.compile(r"^(日本|中国|韓国)$"),
+    re.compile(r"^.+の港湾$"),
     # 国名 + "の" + 名詞、のパターンを除外。単語ではないので。
     #
     #   うくらいなのうちゅうかいはつ /ウクライナの宇宙開発/
