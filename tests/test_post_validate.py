@@ -11,6 +11,8 @@ f = PostValidator(tokenizer)
     "kanji,yomi,expected",
     [
         ("山田タロウ", "やまだたろう", True),
+        ("アイスランドの軍事", "あいすらんどのぐんじ", False),
+        ("軍事史", "ぐんじし", True),
         ("w3m", "ダブリューサンエム または ダブリュースリーエム", False),
         ("3月", "さんがつ", False),
         ("4004", "よんまるまるよん", False),
