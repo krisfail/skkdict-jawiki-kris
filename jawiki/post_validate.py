@@ -69,6 +69,7 @@ INVALID_KANJI_PATTERNS = [
     re.compile(r"^.*〜.*〜.*$"),
     # のろわれたむら /呪われた村<ジェルサレムズ・ロット>/
     re.compile(r".*[<>].*"),
+    re.compile(r"^.+[市県]内の通り$"),
 ]
 
 
