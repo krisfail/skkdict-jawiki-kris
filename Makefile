@@ -15,7 +15,7 @@ dat/jawiki-latest-pages-articles.xml:
 	curl -s https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles.xml.bz2 | bunzip2 > dat/jawiki-latest-pages-articles.xml
 
 dat/grepped.txt: dat/jawiki-latest-pages-articles.xml
-	grep -E "<title>.*</title>|'''[』|（(]" dat/jawiki-latest-pages-articles.xml > dat/grepped.txt
+	grep -iE "<title>.*</title>|'''[』|（(]|\{\{[[:space:]]*(infobox[[:space:]_]+(bilateral[[:space:]_]+relations|両国関係)|bilateral)([[:space:]|}]|$$)" dat/jawiki-latest-pages-articles.xml > dat/grepped.txt
 
 dat/scanned.tsv: dat/grepped.txt bin/scanner.py jawiki/scanner.py
 	uv run python3 bin/scanner.py
