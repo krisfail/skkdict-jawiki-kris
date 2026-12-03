@@ -62,6 +62,7 @@ INVALID_KANJI_PATTERNS = [
     ),
     re.compile(r"^.*(に関する特別措置法|に関する政令|を提供する法律|との間の協定|ニ関スル法律|に関する省令|を改正する法律)$"),
     re.compile(r"^地域医療連携推進法人.+$"),
+    re.compile(r"^.+の原子力発電所$"),
     # https://github.com/tokuhirom/jawiki-kana-kanji-dict/issues/20
     re.compile(r"^.*のゲーム$"),
     re.compile(r"^.*の用語$"),
