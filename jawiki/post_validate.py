@@ -65,6 +65,7 @@ INVALID_KANJI_PATTERNS = [
     # https://github.com/tokuhirom/jawiki-kana-kanji-dict/issues/20
     re.compile(r"^.*のゲーム$"),
     re.compile(r"^.*の用語$"),
+    re.compile(r"^.+の(?:あらすじ|各回概要)$"),
     # ししょうしりーずししょうとぼくと /師匠シリーズ 〜師匠と僕と〜/
     re.compile(r"^.*〜.*〜.*$"),
     # のろわれたむら /呪われた村<ジェルサレムズ・ロット>/
